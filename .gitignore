@@ -1,0 +1,4 @@
+*
+!.gitignore
+!lamportsUhr.c
+!servcli.c
